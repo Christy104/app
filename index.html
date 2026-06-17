@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html ng-app="myapp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>angular js 2</title>
+<script src="/node_modules/angular/angular.js"></script>
+<script src="javascript/app.js"></script>
+</head>
+<body ng-controller="maincontroller" style="background-color: rgb(235, 205, 209);align-items: center;">
+    <h1 style="color: darkslategray;" >{{studentname}}</h1>
+    <div ng-controller="mycontroller">
+    <h1>{{message}}</h1>
+    </div>
+    <div ng-controller="parentcontroller">
+        <h1>parent controller</h1>
+        <p>Email: {{email}}</p>
+         <div ng-controller="childcontroller">
+        <h2>childcontroller</h2>
+        <h1>phone no:{{number}}</h1>
+         </div>
+    </div>
+    <div></div>
+    <marquee style="font-size: 200px; color: rgb(86, 38, 38);"> Denny hoe Denny hoe Denny hoe Denny hoe Denny hoe Denny hoe Denny hoe Denny hoe Denny hoe Denny hoe</marquee>
+</body>
+</html>
